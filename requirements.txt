@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+xgboost
+ta
+MetaTrader5
+matplotlib
+seaborn
+jupyter
